@@ -1,1 +1,1 @@
-Welcome to the imad-app wiki!
+Welcome to the imad-app !
